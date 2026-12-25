@@ -54,7 +54,12 @@ This project is configured with GitHub Actions. To publish a new release for all
 
 ### Licensing
 
-All files that originate from this project are dedicated to the public domain. I would love pull requests, and will assume that they are also dedicated to the public domain.
+Code belongs to those who created it; we only added to it.
+
+- **Nightcode**, by Zach Oakes and contributors, is in the public domain: [UNLICENSE](UNLICENSE). Our changes to its files, and pull requests to them, are too.
+- **Our own new files** are under [VOLNOSTI](LICENSE-VOLNOSTI).
+
+Which file is whose: [LICENSING.md](LICENSING.md).
 
 ---
 
@@ -89,7 +94,12 @@ java -jar clojure-code-<os>.jar
 
 ### Ліцензія
 
-Усі файли, що походять з цього проєкту, передані в суспільне надбання (public domain). Буду радий pull request'ам і вважатиму, що вони також передані в суспільне надбання.
+Код належить тому, хто його створив. Ми лише дещо додали й чужого не присвоюємо.
+
+- **Nightcode** Зака Оукса та учасників віддано в суспільне надбання: [UNLICENSE](UNLICENSE). Наші зміни в його файлах і ваші внески до них теж.
+- **Наші власні нові файли** під [ВОЛЬНОСТЯМИ](LICENSE-VOLNOSTI).
+
+Який файл чий: [LICENSING.md](LICENSING.md).
 
 ---
 
@@ -124,4 +134,9 @@ Dieses Projekt ist mit GitHub Actions konfiguriert. So veröffentlichst du ein n
 
 ### Lizenz
 
-Alle Dateien, die aus diesem Projekt stammen, sind der Public Domain gewidmet. Ich freue mich über Pull Requests und gehe davon aus, dass auch diese der Public Domain gewidmet sind.
+Code gehört denen, die ihn geschaffen haben; wir haben nur etwas hinzugefügt.
+
+- **Nightcode** von Zach Oakes und Mitwirkenden ist gemeinfrei: [UNLICENSE](UNLICENSE). Das gilt auch für unsere Änderungen an seinen Dateien und für Pull Requests dazu.
+- **Unsere eigenen neuen Dateien** stehen unter [VOLNOSTI](LICENSE-VOLNOSTI).
+
+Welche Datei wem gehört: [LICENSING.md](LICENSING.md).
